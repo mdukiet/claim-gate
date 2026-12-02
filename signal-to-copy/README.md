@@ -12,12 +12,12 @@ Test case: B2B insurance software (fictional).
 
 ![Signal to approved copy workflow](signal-to-copy-flowchart.png)
 
-*13 stages in six blocks, with three validation gates (3, 5 and 12) and four human decision points (6, 9, 11 and 13).*
+*13 stages in six blocks, with three validation gates (1, 5 and 12) and four human decision points (6, 9, 11 and 13).*
 
 | Block | Stages | Who decides |
 |---|---|---|
-| **Signal and relevance** | 1 Signal intake · 2 Relevance matching | System |
-| **Evidence and claims** | 3 Evidence governance *(gate)* · 4 Claim generation | System |
+| **Signal and relevance** | 1 Signal intake *(gate)* · 2 Relevance matching | System |
+| **Evidence and claims** | 3 Evidence governance · 4 Claim generation | System |
 | **Claim check** | 5 Claim Gate *(gate)* · 6 Claim approval | **Claim verifier** |
 | **Angle** | 7 Prioritisation · 8 Narrative and angle · 9 Narrative approval | **Campaign owner** |
 | **Copy** | 10 Copy generation · 11 Version selection | **Content specialist** |
