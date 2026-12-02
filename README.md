@@ -107,7 +107,7 @@ Known limits:
 - `README.md`: this overview
 - `claim-gate-flowchart.png`: the workflow diagram
 - `LICENSE`: terms of use
-- signal-to-copy/: the Signal to approved copy variant (README and workflow diagram)
+signal-to-copy/: the Signal to approved copy variant (README and workflow diagram)
 
 The full prompt is **not published** in this repository. If you would like to discuss the architecture in more detail, please get in touch.
 
