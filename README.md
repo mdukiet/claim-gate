@@ -82,6 +82,10 @@ Evidence: internal lab report `LR-2025-014` for a fictional analyzer, "LumiCheck
 | LumiCheck showed 99% agreement with the reference method. | LR-2025-014 | Kate Wright (fictional) | Allowed with qualification | Supported, but the claim needs its limitation attached ("in lab testing"). |
 | LumiCheck is 99% accurate. | LR-2025-014 | n/a | **Blocked** | "Accurate" goes beyond agreement with a reference method. It extends the claim past the evidence boundary. |
 
+## Variants
+
+Signal to approved copy: Claim Gate inside a 13-stage workflow for signal-driven B2B content. An external signal sets the topic, only confirmed knowledge-base entries support facts, and four human decision points control what is used. Test case: B2B insurance software (fictional).
+
 ## Live Demo
 
 <p align="center">
@@ -103,6 +107,7 @@ Known limits:
 - `README.md`: this overview
 - `claim-gate-flowchart.png`: the workflow diagram
 - `LICENSE`: terms of use
+- signal-to-copy/: the Signal to approved copy variant (README and workflow diagram)
 
 The full prompt is **not published** in this repository. If you would like to discuss the architecture in more detail, please get in touch.
 
